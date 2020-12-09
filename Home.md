@@ -15,7 +15,11 @@ The HEp-2 cell images are from the international competition on cell image class
 Please finetune the pretrained AlexNet model for the cell image classification task. Specifically, you need to:
 
 (1) use the architecture of AlexNet to construct the cell image classification model;
+
 (2) use the weights in the pretrained AlexNet to initialize the weights of the model;
+
 (3) change the number of neurons in the output layer (i.e., number of classes) in the model from 1000 (used by imageNet)  to 6 classes (used in the task);
+
 (4) Train the model for a few epochs;
+
 (5) Use the finetuned model to classify the test cell images.
