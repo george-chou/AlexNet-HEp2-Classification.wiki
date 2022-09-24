@@ -24,7 +24,7 @@ The training set contains 8,701 images, the validation set includes 2,175 cell i
 The human epithelial 2 (HEp-2) cells are epithelial cells of carcinoma of the larynx human. They are used for laboratory diagnostics for the detection of autoimmune antibodies and antinuclear antibodies. This specific type of cells represents the substrate of choice for the search for autoimmune antibodies with the indirect immunofluorescence technique due to their tumour nature.
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/HEp-2/f0.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/AlexNet-HEp2-Classification/f0.png"/><br>
 <b>Figure 1: HEp-2 example cell images of ICPR2014 dataset</b>
 </div>
 
