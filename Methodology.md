@@ -32,7 +32,7 @@ The backpropagation algorithm works by calculating the gradient of the loss func
 The CNN stands for the convolutional neural network, which is a kind of feedforward neural network that includes convolution computing and has a fully connected system. As one of the usual methods in deep learning, CNN has representative learning capabilities and can do the shift-invariant classification of input information due to its hierarchical structure, so they are also named shift-invariant artificial neural networks.
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/HEp-2/f2.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/AlexNet-HEp2-Classification/f2.png"/><br>
 <b>Figure 2: The architecture of original CNN</b>
 </div>
 
@@ -51,7 +51,7 @@ PyTorch is an open-source library for Python machine learning, based on Torch, C
 To install it via pip, we can use the command line generator on Pytorch official index (https://pytorch.org/get-started/locally/) to automatically create the installation command line and copy it into the terminal of our system. Directly using ‘pip install pytorch’ or ‘pip3 install --upgrade alexnet_pytorch’ may cause pip to return errors.
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/HEp-2/f3.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/AlexNet-HEp2-Classification/f3.png"/><br>
 <b>Figure 3: The command line generator on Pytorch official website</b>
 </div>
 
@@ -60,7 +60,7 @@ To install it via pip, we can use the command line generator on Pytorch official
 AlexNet took part in the ImageNet Large-Scale Visual Recognition Challenge on 30 September 2012. The network's top 5 errors were 15.3%, 10.8 percentage points lower than the second place. The main result of the original paper was that the depth of the model was critical to its high performance and that the model was computationally expensive but feasible due to the use of a GPU in the training process.
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/HEp-2/f4.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/AlexNet-HEp2-Classification/f4.png"/><br>
 <b>Figure 4: The structure of the AlexNet</b>
 </div>
 
@@ -83,7 +83,7 @@ Data augmentation is like an image pre-processing in the training phase. When ou
 5) Blur;
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/HEp-2/f5.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/AlexNet-HEp2-Classification/f5.png"/><br>
 <b>Figure 5: All kinds of data augmentation methods</b>
 </div>
 
