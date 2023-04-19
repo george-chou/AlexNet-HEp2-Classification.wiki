@@ -212,7 +212,7 @@ plt.show()
 Then we can receive the loss curve and show it in the following picture:
 
 <div align=center>
-<img width="605" src="https://picrepo.netlify.app/AlexNet-HEp2-Classification/f12.png"/><br>
+<img width="605" src="https://user-images.githubusercontent.com/20459298/233108330-9b671a37-c4c7-409f-a305-9a58e3b58a87.png"/><br>
 <b>Figure 6: Loss curve</b>
 </div>
 
@@ -221,7 +221,7 @@ Although the loss is fluctuating during the whole process, the main trend of thi
 Then we plot the accuracy curve of training and validation data loader, which is shown as follow:
 
 <div align=center>
-<img width="605" src="https://picrepo.netlify.app/AlexNet-HEp2-Classification/f13.png"/><br>
+<img width="605" src="https://user-images.githubusercontent.com/20459298/233108425-a9268ec2-1334-4643-acc8-bf81e4099003.png"/><br>
 <b>Figure 7: Training and validation accuracy</b>
 </div>
 
